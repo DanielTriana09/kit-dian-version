@@ -1,0 +1,26 @@
+# Tabla de tributos de la DIAN para ContaKit (Excel COMPLETO y Organizador).
+# Una línea por tributo:  código ; abreviatura ; nombre
+# Si la DIAN crea un tributo nuevo, agrega su línea aquí y ContaKit lo usa en máximo 6 horas (sin kit nuevo).
+# Las líneas que empiezan con # no se leen.
+01 ; IVA ; Impuesto sobre las ventas
+02 ; IC ; Impuesto al consumo departamental nominal
+03 ; ICA ; Industria, comercio y avisos
+04 ; INC ; Impuesto nacional al consumo
+05 ; ReteIVA ; Retención sobre el IVA
+06 ; ReteRenta ; Retención sobre la renta
+07 ; ReteICA ; Retención sobre el ICA
+08 ; IC Porcentual ; Impuesto al consumo departamental porcentual
+20 ; FtoHorticultura ; Cuota de fomento hortifrutícola
+21 ; Timbre ; Impuesto de timbre
+22 ; INC Bolsas ; Impuesto al consumo de bolsa plástica
+23 ; INCarbono ; Impuesto nacional al carbono
+24 ; INCombustibles ; Impuesto nacional a los combustibles
+25 ; Sobretasa Combustibles ; Sobretasa a los combustibles
+26 ; Sordicom ; Contribución de combustibles (Sordicom)
+30 ; IC Datos ; Impuesto al consumo de datos
+32 ; ICL ; Impuesto al consumo de licores, vinos y aperitivos
+33 ; INPP ; Impuesto nacional a productos plásticos
+34 ; IBUA ; Bebidas ultraprocesadas azucaradas
+35 ; ICUI ; Comestibles ultraprocesados
+36 ; ADV ; Ad valorem
+ZZ ; ZZ ; Otros tributos, tasas y contribuciones
